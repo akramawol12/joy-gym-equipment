@@ -1,0 +1,6 @@
+{
+  "name": "Joy Gym Equipment",
+  "description": "Premium gym & fitness equipment shop in Bole Atlas, Addis Ababa, Ethiopia. High-end cardio, strength, and expert setup. Call 094 669 0038.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
